@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Обо мне | Elinova Web Developer</title>
+  <meta name="description" content="Информация о веб-разработчике Elinova, подход к работе и причины выбрать меня для создания сайта." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page-card">
+    <header class="header">
+      <a class="logo" href="index.html" aria-label="Elinova Web Developer"><img src="logo-transparent.png" alt="Elinova Web Developer" /></a>
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span></button>
+      <nav class="nav">
+        <a href="index.html" class="nav-link"><span class="i18n" data-lang="ru">Главная</span><span class="i18n" data-lang="en">Home</span><span class="i18n" data-lang="et">Pealeht</span></a>
+        <a href="portfolio.html" class="nav-link"><span class="i18n" data-lang="ru">Проекты</span><span class="i18n" data-lang="en">Projects</span><span class="i18n" data-lang="et">Projektid</span></a>
+        <a href="services.html" class="nav-link"><span class="i18n" data-lang="ru">Услуги</span><span class="i18n" data-lang="en">Services</span><span class="i18n" data-lang="et">Teenused</span></a>
+        <a href="reviews.html" class="nav-link"><span class="i18n" data-lang="ru">Отзывы</span><span class="i18n" data-lang="en">Reviews</span><span class="i18n" data-lang="et">Arvustused</span></a>
+        <a href="about.html" class="nav-link active" aria-current="page"><span class="i18n" data-lang="ru">Обо мне</span><span class="i18n" data-lang="en">About me</span><span class="i18n" data-lang="et">Minust</span></a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-cta" href="mailto:elianawebwork@gmail.com?subject=Обсуждение проекта"><span class="i18n" data-lang="ru">Обсудить проект</span><span class="i18n" data-lang="en">Discuss project</span><span class="i18n" data-lang="et">Aruta projekti</span></a>
+        <div class="lang-switcher">
+          <button class="lang-trigger" type="button" aria-expanded="false"><span class="current-flag">🇷🇺</span><span class="current-lang">RU</span><span class="trigger-arrow" aria-hidden="true"></span></button>
+          <div class="lang-menu" role="group" aria-label="Language switcher">
+            <button class="lang-btn" data-lang="et"><span class="lang-flag">🇪🇪</span> ET</button>
+            <button class="lang-btn active" data-lang="ru"><span class="lang-flag">🇷🇺</span> RU</button>
+            <button class="lang-btn" data-lang="en"><span class="lang-flag">🇬🇧</span> EN</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="about-page about-reference-layout">
+      <section class="about-intro">
+        <p class="about-kicker i18n" data-lang="ru">Обо мне</p>
+        <p class="about-kicker i18n" data-lang="en">About me</p>
+        <p class="about-kicker i18n" data-lang="et">Minust</p>
+        <h1 class="about-page-title i18n" data-lang="ru">Веб-разработчик и дизайнер</h1>
+        <h1 class="about-page-title i18n" data-lang="en">Web developer and designer</h1>
+        <h1 class="about-page-title i18n" data-lang="et">Veebiarendaja ja disainer</h1>
+        <p class="about-page-lead i18n" data-lang="ru">Меня зовут Элиана. Я закончила университет по направлению Computer Science. Создаю сайты, в которых каждая деталь имеет значение. Для меня важно не просто сделать красивый дизайн, а создать удобный, продуманный сайт, который отражает индивидуальность вашего бизнеса.</p>
+        <p class="about-page-lead i18n" data-lang="en">My name is Eliana. I graduated with a degree in Computer Science. I create websites where every detail matters. For me, it is not enough to make a beautiful design, I want to create a practical, thoughtful website that reflects your business identity.</p>
+        <p class="about-page-lead i18n" data-lang="et">Minu nimi on Eliana. Olen lõpetanud Computer Science'i eriala. Loon veebilehti, kus iga detail on oluline. Minu jaoks ei piisa ainult ilusast disainist, tahan luua mugava ja läbimõeldud veebilehe, mis peegeldab teie ettevõtte eripära.</p>
+      </section>
+
+      <section class="about-reference-grid">
+        <a class="about-reference-cta" href="portfolio.html">
+          <span class="i18n" data-lang="ru">Посмотреть проекты</span><span class="i18n" data-lang="en">View projects</span><span class="i18n" data-lang="et">Vaata projekte</span>
+        </a>
+        <div class="about-reference-reasons">
+          <h2 class="about-section-title i18n" data-lang="ru">Почему стоит выбрать меня</h2>
+          <h2 class="about-section-title i18n" data-lang="en">Why choose me</h2>
+          <h2 class="about-section-title i18n" data-lang="et">Miks valida mind</h2>
+          <ul class="about-reason-list">
+            <li class="about-reason-entry">
+              <strong class="i18n" data-lang="ru">Разрабатываю сайт сама</strong><strong class="i18n" data-lang="en">I develop the website myself</strong><strong class="i18n" data-lang="et">Arendan veebilehe ise</strong>
+              <p class="i18n" data-lang="ru">Я самостоятельно создаю дизайн и пишу код. Каждый сайт разрабатывается индивидуально под ваши пожелания и задачи бизнеса.</p><p class="i18n" data-lang="en">I create the design and write the code myself. Every website is developed individually for your wishes and business goals.</p><p class="i18n" data-lang="et">Loon disaini ja kirjutan koodi ise. Iga veebileht arendatakse vastavalt teie soovidele ja ettevõtte eesmärkidele.</p>
+            </li>
+            <li class="about-reason-entry">
+              <strong class="i18n" data-lang="ru">Оптимизирую сайт (SEO)</strong><strong class="i18n" data-lang="en">I optimize the website (SEO)</strong><strong class="i18n" data-lang="et">Optimeerin veebilehte (SEO)</strong>
+              <p class="i18n" data-lang="ru">Умею настраивать сайт для поисковых систем, чтобы потенциальным клиентам было проще найти вас в Google.</p><p class="i18n" data-lang="en">I can optimize the website for search engines so potential clients can find you more easily on Google.</p><p class="i18n" data-lang="et">Oskan veebilehte otsingumootoritele kohandada, et potentsiaalsetel klientidel oleks teid Google'is lihtsam leida.</p>
+            </li>
+            <li class="about-reason-entry">
+              <strong class="i18n" data-lang="ru">Высшее образование</strong><strong class="i18n" data-lang="en">Higher education</strong><strong class="i18n" data-lang="et">Kõrgharidus</strong>
+              <p class="i18n" data-lang="ru">Имею высшее образование в области Computer Science.</p><p class="i18n" data-lang="en">I have a higher education degree in Computer Science.</p><p class="i18n" data-lang="et">Mul on kõrgharidus Computer Science'i valdkonnas.</p>
+            </li>
+            <li class="about-reason-entry">
+              <strong class="i18n" data-lang="ru">Вы видите и тестируете сайт с самого начала</strong><strong class="i18n" data-lang="en">You see and test the website from the start</strong><strong class="i18n" data-lang="et">Näete ja testite veebilehte algusest peale</strong>
+              <p class="i18n" data-lang="ru">Уже на начальном этапе разработки я предоставляю временную ссылку на сайт.</p><p class="i18n" data-lang="en">From the early development stage, I provide a temporary link to the website.</p><p class="i18n" data-lang="et">Juba arenduse alguses annan teile veebilehe ajutise lingi.</p>
+            </li>
+            <li class="about-reason-entry">
+              <strong class="i18n" data-lang="ru">Адаптирую под все устройства</strong><strong class="i18n" data-lang="en">I adapt it for all devices</strong><strong class="i18n" data-lang="et">Kohandan kõigile seadmetele</strong>
+              <p class="i18n" data-lang="ru">Сайт корректно отображается и удобно работает на компьютерах, планшетах и смартфонах.</p><p class="i18n" data-lang="en">The website displays correctly and works comfortably on computers, tablets and smartphones.</p><p class="i18n" data-lang="et">Veebileht kuvatakse korrektselt ja töötab mugavalt arvutites, tahvelarvutites ja nutitelefonides.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="about-reference-approach">
+          <h2 class="about-section-title i18n" data-lang="ru">Мой подход</h2>
+          <h2 class="about-section-title i18n" data-lang="en">My approach</h2>
+          <h2 class="about-section-title i18n" data-lang="et">Minu lähenemine</h2>
+          <p class="about-page-text i18n" data-lang="ru">Для меня важно, чтобы процесс работы был комфортным и понятным. Я всегда прислушиваюсь к пожеланиям клиента и делаю сайт так, как вы хотите.</p>
+          <p class="about-page-text i18n" data-lang="en">It is important to me that the process is comfortable and clear. I always listen to the client’s wishes and create the website the way you want it.</p>
+          <p class="about-page-text i18n" data-lang="et">Minu jaoks on oluline, et tööprotsess oleks mugav ja arusaadav. Kuulan alati kliendi soove ja loon veebilehe nii, nagu teie soovite.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand"><a class="footer-logo" href="index.html" aria-label="Elinova Web Developer"><img src="logo-transparent.png" alt="Elinova Web Developer" /></a></div>
+        <div class="footer-actions">
+          <a class="footer-email" href="mailto:elianawebwork@gmail.com">elianawebwork@gmail.com</a>
+          <span class="footer-divider" aria-hidden="true"></span>
+          <a class="footer-social" href="https://www.instagram.com/elinova_web_dev?hvrq=Y2tvaWRkbWMxeDkx&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+          </a>
+          <a class="footer-social" href="https://www.facebook.com/share/1D187484by/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M13.5 7.5h-1.2c-1.1 0-1.8.7-1.8 2v1.4H9v2.3h1.5v3.8h2.4v-3.8h1.8l.3-2.3h-2.1V9.8c0-.5.2-.8.8-.8h1.3z"></path></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom"><span class="i18n" data-lang="ru">© 2025. Разработка сайтов на заказ. Все права защищены</span><span class="i18n" data-lang="en">© 2025. Custom website development. All rights reserved</span><span class="i18n" data-lang="et">© 2025. Kohandatud veebilehtede arendus. Kõik õigused kaitstud</span></div>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      const buttons = document.querySelectorAll(".lang-btn");
+      const html = document.documentElement;
+      const allTexts = document.querySelectorAll(".i18n");
+      const flags = { et: "🇪🇪", ru: "🇷🇺", en: "🇬🇧" };
+      const switcher = document.querySelector(".lang-switcher");
+      const trigger = document.querySelector(".lang-trigger");
+      const setLanguage = (lang) => {
+        html.setAttribute("lang", lang);
+        localStorage.setItem("siteLang", lang);
+        allTexts.forEach((el) => { el.style.display = el.dataset.lang === lang ? "" : "none"; });
+        buttons.forEach((btn) => btn.classList.toggle("active", btn.dataset.lang === lang));
+        trigger.querySelector(".current-flag").textContent = flags[lang];
+        trigger.querySelector(".current-lang").textContent = lang.toUpperCase();
+        switcher.classList.remove("open");
+      };
+      trigger.addEventListener("click", (event) => { event.stopPropagation(); switcher.classList.toggle("open"); });
+      document.addEventListener("click", () => switcher.classList.remove("open"));
+      buttons.forEach((btn) => btn.addEventListener("click", () => setLanguage(btn.dataset.lang)));
+      setLanguage(["ru", "en", "et"].includes(localStorage.getItem("siteLang")) ? localStorage.getItem("siteLang") : "ru");
+    })();
+  </script>
+  <script>
+    (function () {
+      const header = document.querySelector(".header");
+      const toggle = document.querySelector(".nav-toggle");
+      if (!header || !toggle) return;
+      toggle.addEventListener("click", (event) => {
+        event.stopPropagation();
+        const isOpen = header.classList.toggle("menu-open");
+        toggle.setAttribute("aria-expanded", String(isOpen));
+      });
+      document.addEventListener("click", (event) => {
+        if (!header.contains(event.target)) {
+          header.classList.remove("menu-open");
+          toggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
